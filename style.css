@@ -1,0 +1,88 @@
+/* Gradient background */
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #8e2de2, #4a00e0, #ff0080, #ff8c00);
+    background-size: 400% 400%;
+    animation: gradientAnimation 15s ease infinite;
+}
+
+/* Animate gradient for smooth effect */
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Glassmorphism form */
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    width: 400px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #fff;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+    color: #fff;
+}
+
+form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+form input::placeholder {
+    color: #ddd;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.error {
+    color: #ff6b6b;
+    font-size: 0.85em;
+    margin-bottom: 5px;
+}
+
+#successMsg {
+    color: #00ff99;
+    margin-top: 10px;
+    text-align: center;
+    font-weight: bold;
+}
